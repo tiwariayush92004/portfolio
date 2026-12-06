@@ -1,0 +1,75 @@
+.hero {
+  background-color: var(--light-background);
+  padding: 100px 0;
+  text-align: center;
+}
+
+.hero-greeting {
+  color: var(--light-text);
+  font-size: 18px;
+}
+
+.hero-name {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.hero-role {
+  font-size: 24px;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  color: var(--light-text);
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Buttons (we will reuse these in other sections) */
+.btn {
+  padding: 10px 24px;
+  border-radius: 5px;
+  font-size: 16px;
+  border: 2px solid var(--primary);
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.btn-outline {
+  color: var(--primary);
+}
+
+.btn-outline:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero-name {
+    font-size: 34px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}

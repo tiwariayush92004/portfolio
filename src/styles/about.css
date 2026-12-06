@@ -1,0 +1,40 @@
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-image {
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: var(--primary);
+  color: white;
+  font-size: 56px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  object-fit: cover;
+}
+
+.about-text p {
+  color: var(--light-text);
+  margin-bottom: 15px;
+}
+
+.about-details {
+  margin-top: 20px;
+}
+
+.about-details li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
