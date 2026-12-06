@@ -15,6 +15,10 @@ const skills = [
     category: "Tools",
     items: ["Git", "GitHub", "VS Code"],
   },
+  {
+    category: "Languages",
+    items: ["Javascript", "Python", "C", "Java"]
+  }
 ];
 
 export default skills;
